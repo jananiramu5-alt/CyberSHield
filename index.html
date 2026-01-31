@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CYBERSHIELD</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>CYBERSHIELD</h1>
+  <p>AI-Powered Defense Against Digital Threats</p>
+</header>
+<!-- DASHBOARD -->
+<section id="dashboard" class="card">
+  <h2>Command Center Dashboard</h2>
+  <div id="stats"></div>
+</section>
+ <section class="metrics-container">
+  <div class="metric-card gold">
+    <div class="card-header"><span class="label">ACTIVE CASES</span></div>
+    <div class="value" id="activeCount">0</div> 
+    <div class="subtext">Pending investigation</div>
+  </div>
+
+  <div class="metric-card red">
+    <div class="card-header"><span class="label">THREATS NEUTRALIZED</span></div>
+    <div class="value" id="neutralizedCount">0</div>
+    <div class="subtext">Successfully terminated</div>
+  </div>
+
+  <div class="metric-card green">
+    <div class="card-header"><span class="label">TOTAL DETECTIONS</span></div>
+    <div class="value" id="totalCount">0</div>
+    <div class="subtext">Across all vectors</div>
+  </div>
+</section>
+
+
+<section class="metrics-container status-section">
+  <div class="metric-card green">
+    <div class="card-header">
+      <span class="label">SYSTEM OPERATIONAL</span>
+    </div>
+    <div class="value status-text">Online</div>
+  </div>
+
+  <div class="metric-card blue">
+    <div class="card-header">
+      <span class="label">AI ENGINE ACTIVE</span>
+    </div>
+    <div class="value status-text">Optimal</div>
+  </div>
+
+  <div class="metric-card purple">
+    <div class="card-header">
+      <span class="label">SANDBOX ONLINE</span>
+    </div>
+    <div class="value status-text">Secure</div>
+  </div>
+</section>
+
+<section class="actions">
+  <button onclick="initSystem()">Initialize System</button>
+  <button onclick="triggerGlobalScan()">Scan for Threats</button>
+</section>
+
+<hr>
+
+
+<section class="main-content">
+  <div class="chart-container card">
+    <h3>Network Activity Log</h3>
+    <div class="chart-container" style="position: relative; height:300px; width:100%;">
+    <canvas id="networkChart"></canvas>
+</div>
+  </div>
+
+  <div class="health-indicators card">
+    <h3>System Health Indicators</h3>
+    <ul class="indicator-list">
+      <li><span>Firewall Status</span> <strong class="text-green">ACTIVE</strong></li>
+      <li><span>AI Core Analysis</span> <strong class="text-blue">SYNCED</strong></li>
+      <li><span>Encryption Matrix</span> <strong class="text-purple">STABLE</strong></li>
+      <li><span>Database Latency</span> <strong>12ms</strong></li>
+    </ul>
+    <div class="isolation-rate">
+      <div class="rate-label">
+        <span>THREAT ISOLATION RATE</span>
+        <span>94%</span>
+      </div>
+      <div class="progress-bar"><div class="fill" style="width: 94%"></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- FILE SECURITY -->
+<section class="card">
+  <h2>File Security Sandbox</h2>
+  <input type="file" id="fileInput">
+  <button onclick="uploadFile()">Upload & Scan</button>
+  <div id="fileResult"></div>
+</section>
+
+<!-- FRAUD DETECTION -->
+<section class="card">
+  <h2>Fraud Detection</h2>
+
+  <input type="text" id="phone" placeholder="Phone Number">
+  <button onclick="checkPhone()">Check Phone</button>
+
+  <textarea id="message" placeholder="SMS / Message Content"></textarea>
+  <button onclick="checkMessage()">Scan Message</button>
+
+  <div id="fraudResult"></div>
+</section>
+
+<!-- NOTIFICATIONS -->
+<section class="card">
+  <h2>Notifications</h2>
+  <ul id="notifications"></ul>
+</section>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+
+<script src="app.js"></script>
+</body>
+</html>
